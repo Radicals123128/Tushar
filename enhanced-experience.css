@@ -1,0 +1,707 @@
+/* Enhanced Experience & Certifications Styles */
+
+/* Experience Section Styling */
+.experience {
+    background: linear-gradient(135deg, #111 0%, #333 100%);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.experience::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('pattern.png');
+    opacity: 0.05;
+    z-index: 0;
+}
+
+.experience .title::before {
+    background: #fff;
+}
+
+.experience .title::after {
+    background: #111;
+    content: "my journey";
+}
+
+/* Experience Timeline */
+.timeline-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    position: relative;
+    padding: 20px 0;
+}
+
+.timeline-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 4px;
+    height: 100%;
+    background: crimson;
+    transform: translateX(-50%);
+    border-radius: 2px;
+    box-shadow: 0 0 10px rgba(220, 20, 60, 0.5);
+}
+
+.timeline-item {
+    width: 100%;
+    margin-bottom: 70px;
+    position: relative;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-content {
+    width: 45%;
+    padding: 30px;
+    background: rgba(34, 34, 34, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    position: relative;
+    transition: all 0.5s ease;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.timeline-content:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(220, 20, 60, 0.3);
+    background: rgba(40, 40, 40, 0.9);
+}
+
+.timeline-item:nth-child(odd) .timeline-content {
+    float: left;
+    text-align: right;
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+    float: right;
+}
+
+.timeline-content::after {
+    content: '';
+    position: absolute;
+    top: 30px;
+    width: 20px;
+    height: 20px;
+    background: crimson;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(220, 20, 60, 0.5);
+    z-index: 1;
+}
+
+.timeline-item:nth-child(odd) .timeline-content::after {
+    right: -60px;
+}
+
+.timeline-item:nth-child(even) .timeline-content::after {
+    left: -60px;
+}
+
+.timeline-date {
+    position: absolute;
+    top: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: crimson;
+    letter-spacing: 1px;
+}
+
+.timeline-item:nth-child(odd) .timeline-date {
+    right: -220px;
+}
+
+.timeline-item:nth-child(even) .timeline-date {
+    left: -220px;
+}
+
+.timeline-title {
+    margin-bottom: 15px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.timeline-company {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: crimson;
+    font-weight: 500;
+}
+
+.timeline-description {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #ddd;
+}
+
+.timeline-icon {
+    position: absolute;
+    top: 20px;
+    width: 40px;
+    height: 40px;
+    background: #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: crimson;
+    font-size: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    z-index: 2;
+}
+
+.timeline-item:nth-child(odd) .timeline-icon {
+    right: -70px;
+}
+
+.timeline-item:nth-child(even) .timeline-icon {
+    left: -70px;
+}
+
+.timeline-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.timeline-skill {
+    padding: 5px 10px;
+    background: rgba(220, 20, 60, 0.2);
+    color: #fff;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(220, 20, 60, 0.3);
+}
+
+.timeline-content:hover .timeline-skill {
+    background: rgba(220, 20, 60, 0.4);
+    transform: translateY(-2px);
+}
+
+/* Enhanced Certificate Slideshow */
+.certificate-section {
+    padding: 80px 0;
+    background: #111;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.certificate-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('pattern.png');
+    opacity: 0.05;
+    z-index: 0;
+}
+
+.certificate-section .subtitle {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin: 40px 0 30px;
+    color: #fff;
+    font-family: 'Ubuntu', sans-serif;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.certificate-section .subtitle::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 80px;
+    height: 2px;
+    background: crimson;
+    transform: translateX(-50%);
+}
+
+/* Improved slideshow container */
+.slideshow-container {
+    max-width: 900px;
+    position: relative;
+    margin: 50px auto;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #222;
+    z-index: 1;
+    transform: perspective(1000px) rotateX(0deg);
+    transition: transform 0.5s ease;
+}
+
+.slideshow-container:hover {
+    transform: perspective(1000px) rotateX(2deg);
+    box-shadow: 0 20px 50px rgba(220, 20, 60, 0.3);
+}
+
+/* Enhanced slide styling */
+.slide {
+    display: none;
+    position: relative;
+    opacity: 0;
+    height: 500px;
+    transform: scale(0.95);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slide.active {
+    display: block;
+    opacity: 1;
+    transform: scale(1);
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+    background: #222;
+    transition: all 0.5s ease;
+    filter: brightness(0.9);
+}
+
+.slide:hover img {
+    filter: brightness(1.1);
+}
+
+/* Enhanced caption */
+.slide-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    transform: translateY(0);
+    backdrop-filter: blur(5px);
+}
+
+.slide:hover .slide-caption {
+    background: rgba(220, 20, 60, 0.8);
+    transform: translateY(-5px);
+}
+
+/* Certificate info */
+.certificate-info {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    backdrop-filter: blur(5px);
+    transition: all 0.3s ease;
+    border-left: 3px solid crimson;
+}
+
+.slide:hover .certificate-info {
+    background: rgba(220, 20, 60, 0.8);
+    transform: translateX(5px);
+}
+
+/* Certificate badge */
+.certificate-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    backdrop-filter: blur(5px);
+    transition: all 0.3s ease;
+    border-right: 3px solid crimson;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.certificate-badge::before {
+    content: '✓';
+    color: crimson;
+    font-weight: bold;
+}
+
+.slide:hover .certificate-badge {
+    background: rgba(220, 20, 60, 0.8);
+    transform: translateX(-5px);
+}
+
+/* Improved navigation buttons */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: 50px;
+    height: 50px;
+    margin-top: -25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    transition: 0.6s ease;
+    border-radius: 50%;
+    user-select: none;
+    background: rgba(0, 0, 0, 0.5);
+    border: none;
+    z-index: 10;
+    opacity: 0.7;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transform: translateY(0);
+}
+
+/* Button states for enhanced interactivity */
+.btn-clicked {
+    transform: scale(0.9) !important;
+    background-color: crimson !important;
+}
+
+.btn-highlight {
+    background-color: rgba(220, 20, 60, 0.8) !important;
+    transform: scale(1.1) !important;
+}
+
+.btn-visible {
+    opacity: 1 !important;
+}
+
+/* Touch feedback for mobile */
+.touch-active {
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4) !important;
+}
+
+.swipe-left {
+    transform: perspective(1000px) rotateY(-2deg) !important;
+}
+
+.swipe-right {
+    transform: perspective(1000px) rotateY(2deg) !important;
+}
+
+/* Dot ripple effect */
+.dot-ripple {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(220, 20, 60, 0.5);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation: ripple 0.6s ease-out;
+    pointer-events: none;
+}
+
+@keyframes ripple {
+    0% {
+        width: 0;
+        height: 0;
+        opacity: 0.5;
+    }
+    100% {
+        width: 30px;
+        height: 30px;
+        opacity: 0;
+    }
+}
+
+.prev {
+    left: 20px;
+}
+
+.next {
+    right: 20px;
+}
+
+.prev:hover, .next:hover {
+    background-color: rgba(220, 20, 60, 0.8);
+    color: white;
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+/* Enhanced dots */
+.dots-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: all 0.6s ease;
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.dot::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, transparent 0%, rgba(255,255,255,0.3) 50%, transparent 100%);
+    transform: translateX(-100%);
+    transition: transform 0.6s ease;
+}
+
+.dot:hover::after {
+    transform: translateX(100%);
+}
+
+.active-dot, .dot:hover {
+    background-color: crimson;
+    transform: scale(1.2);
+    border-color: white;
+    box-shadow: 0 0 10px rgba(220, 20, 60, 0.5);
+}
+
+/* Shine effect for certificates */
+.shine-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, 
+                               rgba(255,255,255,0) 0%, 
+                               rgba(255,255,255,0.03) 40%, 
+                               rgba(255,255,255,0.1) 50%, 
+                               rgba(255,255,255,0.03) 60%, 
+                               rgba(255,255,255,0) 100%);
+    transform: translateX(-100%);
+    transition: transform 1.5s ease;
+    pointer-events: none;
+}
+
+.slide:hover .shine-effect {
+    transform: translateX(100%);
+}
+
+/* Animation classes for slides */
+.slide-left {
+    animation: slideLeft 0.8s ease forwards;
+}
+
+.slide-right {
+    animation: slideRight 0.8s ease forwards;
+}
+
+.slide-up {
+    animation: slideUp 0.8s ease forwards;
+}
+
+.slide-down {
+    animation: slideDown 0.8s ease forwards;
+}
+
+.slide-zoom-in {
+    animation: zoomIn 0.8s ease forwards;
+}
+
+.slide-zoom-out {
+    animation: zoomOut 0.8s ease forwards;
+}
+
+.slide-rotate {
+    animation: rotate 0.8s ease forwards;
+}
+
+.slide-flip {
+    animation: flip 0.8s ease forwards;
+}
+
+.fade {
+    animation: fade 0.8s ease forwards;
+}
+
+/* Keyframes for slide animations */
+@keyframes slideLeft {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideRight {
+    from { transform: translateX(-100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(100%); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-100%); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.5); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes zoomOut {
+    from { transform: scale(1.5); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes rotate {
+    from { transform: rotate(-180deg) scale(0.5); opacity: 0; }
+    to { transform: rotate(0) scale(1); opacity: 1; }
+}
+
+@keyframes flip {
+    from { transform: perspective(400px) rotateY(90deg); opacity: 0; }
+    to { transform: perspective(400px) rotateY(0); opacity: 1; }
+}
+
+@keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Responsive styles */
+@media (max-width: 991px) {
+    .timeline-container::before {
+        left: 30px;
+    }
+    
+    .timeline-content {
+        width: calc(100% - 90px);
+        float: right;
+        text-align: left;
+    }
+    
+    .timeline-item:nth-child(odd) .timeline-content {
+        float: right;
+        text-align: left;
+    }
+    
+    .timeline-item:nth-child(odd) .timeline-content::after,
+    .timeline-item:nth-child(even) .timeline-content::after {
+        left: -60px;
+    }
+    
+    .timeline-item:nth-child(odd) .timeline-date,
+    .timeline-item:nth-child(even) .timeline-date {
+        right: auto;
+        left: -220px;
+    }
+    
+    .timeline-item:nth-child(odd) .timeline-icon,
+    .timeline-item:nth-child(even) .timeline-icon {
+        left: -70px;
+    }
+    
+    .timeline-date {
+        position: relative;
+        top: 0;
+        margin-bottom: 10px;
+        left: 0 !important;
+        right: 0 !important;
+        text-align: left;
+    }
+}
+
+@media (max-width: 768px) {
+    .slideshow-container {
+        max-width: 90%;
+    }
+    
+    .slide {
+        height: 400px;
+    }
+    
+    .prev, .next {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+    
+    .slide-caption {
+        padding: 15px;
+        font-size: 16px;
+    }
+    
+    .certificate-info, .certificate-badge {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .timeline-content {
+        padding: 20px;
+    }
+    
+    .timeline-title {
+        font-size: 18px;
+    }
+    
+    .timeline-company {
+        font-size: 16px;
+    }
+    
+    .timeline-description {
+        font-size: 14px;
+    }
+    
+    .slide {
+        height: 300px;
+    }
+    
+    .prev, .next {
+        width: 35px;
+        height: 35px;
+        font-size: 18px;
+    }
+    
+    .dot {
+        height: 12px;
+        width: 12px;
+        margin: 0 3px;
+    }
+    
+    .slide-caption {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
